@@ -1,5 +1,5 @@
 //Braden Elsworth
-//Parallel and Concurrent Programming Project 1
+//Parallel and Concurrent Programming Project 1 (MPI)
 
 #include <stdio.h>
 #include <stdlib.h>
